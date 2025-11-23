@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic and entries</title>
+</head>
+
+<body>
+    {% extends 'learning_logs/base.html' %}
+    {% block content %}
+    <h2>Topic : {{topic}}</h2>
+    <p>Entries:</p>
+    <p>
+        <a href="{% url 'learning_logs:new_entry' topic.id %}">Add new entry</a>
+    </p>
+    <ul>
+        {% for entry in entries %}
+        <li>
+            <p>{{entry.date_added| date:'M d, Y H:i'}}</p>
+        </li>
+        <li>
+            <p>{{entry.text|linebreaks}}</p>
+        </li>
+        {% empty %}
+        <li>There are no entries for this topic</li>
+
+        {% endfor %}
+    </ul>
+    {%endblock content%}
+</body>
+
+</html>
+
+
+<!--We extend base.html, as we do for all pages in the project. Next, we show 
+the topic that’s currently being displayed u, which is stored in the template 
+variable {{ topic }}. The variable topic is available because it’s included 
+in the context dictionary. We then start a bulleted list to show each of the 
+entries v and loop through them as we did the topics earlier w.
+ Each bullet will list two pieces of information: the timestamp and the 
+full text of each entry. For the timestamp x, we display the value of the 
+attribute date_added. In Django templates, a vertical line (|) represents a 
+template filter —a function that modifies the value in a template variable. 
+The filter date:'M d, Y H:i' displays timestamps in the format January 1, 
+2015 23:00. The next line displays the full value of text rather than just the 
+f
+ irst 50 characters from entry. The filter linebreaks y ensures that long text 
+entries include line breaks in a format understood by browsers rather than 
+showing a block of uninterrupted text. At z we use the  empty template 
+tag to print a message informing the user that no entries have been made.-->

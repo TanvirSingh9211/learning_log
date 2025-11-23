@@ -1,0 +1,33 @@
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+
+}
+.content{
+    padding: 30px;
+    margin: 30px 10px;
+    
+    background-color:white;
+    
+}
+body{
+    background-color: whitesmoke;
+}
+a{
+    color: white;
+    
+    text-decoration: none;
+    padding: 5px;
+}
+.footer{
+    text-align: center;
+    background-color: black;
+    color: white;
+    
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+
+}

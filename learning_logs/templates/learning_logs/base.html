@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning_log</title>
+</head>
+<body>
+    <p>
+        <a href="{% url 'learning_logs:home'  %}">Learning log</a>
+        <a href="{% url 'learning_logs:topics' %}">Topics</a>
+    </p>
+    {% block content %} {% endblock content%}
+    
+</body>
+</html>

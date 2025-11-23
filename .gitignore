@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# ---- Django ----
+*.log
+*.pot
+*.pyc
+*.mo
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# ---- Environment / Secret Keys ----
+.env
+.env.prod
+.env.dev
+*.env
+
+# ---- IDE / Editor Specific ----
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ---- System Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Pipenv / Poetry ----
+Pipfile.lock
+poetry.lock
+
+# ---- Byte-compiled ----
+*.pyo
+
+# ---- Backup files ----
+*~
